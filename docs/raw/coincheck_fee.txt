@@ -1,5 +1,5 @@
 取得元：https://coincheck.com/ja/exchange/fee
-取得日時：2026-12-18 02:17:29 UTC
+取得日時：2026-12-18 02:28:30 UTC
 HTTP 200
 
 取引所手数料 | 暗号資産取引所のCoincheck（コインチェック）
