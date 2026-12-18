@@ -1,0 +1,27 @@
+name: 見張り（記録が止まっていたら起動し直す）
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: 記録が動いているか
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          n=$(gh api "repos/$R/actions/workflows/record.yml/runs?per_page=20" \
+              --jq '[.workflow_runs[] | select(.status=="in_progress" or .status=="queued" or .status=="waiting" or .status=="pending")] | length')
+          echo "動いている記録：$n"
+          if [ "$n" = "0" ]; then
+            gh workflow run record.yml -R "$R" --ref main
+            echo "::warning::記録が止まっていたので起動し直しました"
+          fi

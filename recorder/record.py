@@ -58,13 +58,16 @@ class Book:
         self.updated, self.valid = now_ms(), True
 
     def apply(self, bids, asks):
-        for side, rows in ((self.bids, bids), (self.asks, asks)):
+        for side, other, rows, is_bid in ((self.bids, self.asks, bids, True), (self.asks, self.bids, asks, False)):
             for p, s in rows:
                 p, s = float(p), float(s)
                 if s <= 0:
                     side.pop(p, None)
                 else:
                     side[p] = s
+                    # 連続取引中は買いと売りの値段が交差しない。交差する反対側の段は、差分の取りこぼしで残った古い段として消す
+                    for q in [q for q in other if (q <= p if is_bid else q >= p)]:
+                        del other[q]
         self.updated = now_ms()
 
     def top(self):
@@ -181,6 +184,7 @@ async def bitbank(pairs):
                 pending[p] = []
 
 
+GMO_SEEN = {}
 GMO = ["BTC", "ETH", "BCH", "LTC", "XRP", "XLM", "DOT", "ATOM", "FCR", "ADA", "LINK", "DOGE", "SOL", "ASTR", "NAC",
        "WILD", "SUI", "MNT", "BNB"]
 
@@ -211,8 +215,12 @@ async def gmo(symbols):
                                                      [(x["price"], x["size"]) for x in d["asks"]])
                 elif ch == "trades":
                     ts = datetime.fromisoformat(d["timestamp"].replace("Z", "+00:00")).timestamp() * 1000
+                    key = f'{d["timestamp"]}|{d["price"]}|{d["size"]}|{d["side"]}'
+                    GMO_SEEN[key] = GMO_SEEN.get(key, 0) + 1          # 同じ時刻・値段・数量の約定が複数あっても別のものとして残す
                     trade("gmo", d["symbol"], ts, 1 if d["side"] == "BUY" else -1, d["price"], d["size"],
-                          f'{d["timestamp"]}|{d["price"]}|{d["size"]}|{d["side"]}')
+                          f"{key}#{GMO_SEEN[key]}")
+                    if len(GMO_SEEN) > 200_000:
+                        GMO_SEEN.clear()
                 elif "error" in d:
                     status("gmo", "server_error", d)
         finally:

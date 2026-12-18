@@ -38,9 +38,11 @@ PAGES = {
     "gmo_api_docs": "https://api.coin.z.com/docs/",
     "gmo_fee": "https://coin.z.com/jp/corporate/info/fee/",
     "bitflyer_api_docs": "https://lightning.bitflyer.com/docs?lang=ja",
-    "bitflyer_fee": "https://bitflyer.com/ja-jp/commission",
+    "bitflyer_fee": "https://bitflyer.com/ja-jp/s/commission",
     "coincheck_api_docs": "https://coincheck.com/ja/documents/exchange/api",
     "coincheck_fee": "https://coincheck.com/ja/exchange/fee",
+    "coincheck_order_rules": "https://faq.coincheck.com/answer/687f631987e2e0e20860c083/",
+    "coincheck_ratelimit_news": "https://corporate.coincheck.com/news/zBj-x_Xq",
     "bitbank_fee": "https://bitbank.cc/docs/fees/",
     "bitbank_api_readme": "https://raw.githubusercontent.com/bitbankinc/bitbank-api-docs/master/rest-api.md",
     "bitbank_public_api": "https://raw.githubusercontent.com/bitbankinc/bitbank-api-docs/master/public-api.md",
@@ -80,7 +82,7 @@ def pages():
     rows = []
     for name, url in PAGES.items():
         try:
-            r = requests.get(url, headers={**UA, "Accept-Language": "ja"}, timeout=30)
+            r = requests.get(url, headers={**UA, "Accept-Language": "ja"}, timeout=60)
             txt = r.text if url.endswith(".md") else text_of(r.text)
             (OUT / f"{name}.txt").write_text(f"取得元：{url}\n取得日時：{time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())}\n"
                                               f"HTTP {r.status_code}\n\n{txt}")
