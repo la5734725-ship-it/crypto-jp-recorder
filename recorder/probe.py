@@ -83,6 +83,8 @@ def pages():
     for name, url in PAGES.items():
         try:
             r = requests.get(url, headers={**UA, "Accept-Language": "ja"}, timeout=60)
+            if not r.encoding or r.encoding.lower() == "iso-8859-1":
+                r.encoding = "utf-8"          # 文字コードの指定がないページを正しく読む
             txt = r.text if url.endswith(".md") else text_of(r.text)
             (OUT / f"{name}.txt").write_text(f"取得元：{url}\n取得日時：{time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())}\n"
                                               f"HTTP {r.status_code}\n\n{txt}")
