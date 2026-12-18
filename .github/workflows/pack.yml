@@ -1,0 +1,45 @@
+name: 保存のまとめ（容量を抑える）
+
+# 毎日1回。3日たった日（UTC）の30分ごとのファイルを種類ごとに1つにまとめ（中身は同じ、約半分の大きさ）、
+# 1分ごとの集計を足す。180日たった日は板と約定の生データを消して集計だけ残す。詳しくは recorder/pack.py。
+# データはリリースにだけ置く（git には入れない）。
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      older_than:
+        description: "この日数より前の日をまとめる"
+        default: "3"
+      retain:
+        description: "この日数より前の日は、板と約定の生データを消す"
+        default: "180"
+      dry:
+        description: "true なら何をするかだけ出す"
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pack
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "pyarrow>=15"
+      - name: まとめる
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          python recorder/pack.py
+          --older-than "${{ inputs.older_than || '3' }}"
+          --retain "${{ inputs.retain || '180' }}"
+          ${{ inputs.dry == 'true' && '--dry' || '' }}
