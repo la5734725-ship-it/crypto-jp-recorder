@@ -1,0 +1,29 @@
+name: 接続確認と公式ページの取得
+
+on:
+  push:
+    branches: [main]
+    paths: ["recorder/probe.py", ".github/workflows/probe.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests websockets
+      - run: python recorder/probe.py
+      - name: 結果をコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "接続確認と公式ページ $(date -u +%Y-%m-%dT%H:%M)"
+          git push
