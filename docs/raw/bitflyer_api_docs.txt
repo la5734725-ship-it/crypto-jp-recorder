@@ -1,5 +1,5 @@
 取得元：https://lightning.bitflyer.com/docs?lang=ja
-取得日時：2026-12-18 02:27:29 UTC
+取得日時：2026-12-18 02:35:08 UTC
 HTTP 200
 
 Bitcoin Exchange - bitFlyer Lightning

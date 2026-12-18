@@ -1,5 +1,5 @@
 取得元：https://raw.githubusercontent.com/bitbankinc/bitbank-api-docs/master/rest-api.md
-取得日時：2026-12-18 02:28:32 UTC
+取得日時：2026-12-18 02:36:11 UTC
 HTTP 200
 
 [日本語](rest-api_JP.md)

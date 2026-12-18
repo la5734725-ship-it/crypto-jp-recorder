@@ -1,5 +1,5 @@
 取得元：https://corporate.coincheck.com/news/zBj-x_Xq
-取得日時：2026-12-18 02:28:31 UTC
+取得日時：2026-12-18 02:36:10 UTC
 HTTP 200
 
 取引所APIのレートリミット変更のお知らせ ｜コインチェック株式会社

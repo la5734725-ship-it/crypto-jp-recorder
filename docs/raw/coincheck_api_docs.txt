@@ -1,5 +1,5 @@
 取得元：https://coincheck.com/ja/documents/exchange/api
-取得日時：2026-12-18 02:28:29 UTC
+取得日時：2026-12-18 02:36:09 UTC
 HTTP 200
 
 取引所APIドキュメント | 暗号資産取引所のCoincheck（コインチェック）
@@ -422,7 +422,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "btc_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -432,7 +432,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "eth_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -442,7 +442,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "etc_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -452,7 +452,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "lsk_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -462,7 +462,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "xrp_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -472,7 +472,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "xem_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -482,7 +482,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "bch_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -492,7 +492,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "mona_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -502,7 +502,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "iost_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -512,7 +512,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "chz_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -522,7 +522,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "imx_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -532,7 +532,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "shib_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -542,7 +542,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "avax_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -552,7 +552,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "fnct_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -562,7 +562,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "wbtc_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -572,7 +572,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "bril_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -582,7 +582,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "doge_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -592,7 +592,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "pepe_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -602,7 +602,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "mask_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -612,7 +612,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "mana_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -622,7 +622,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "trx_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -632,7 +632,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "grt_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -642,7 +642,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "sol_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -652,7 +652,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "fpl_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
@@ -662,7 +662,7 @@ pair を指定した場合はその通貨のみ返す
 {
 "pair": "sui_jpy",
 "status": "available",
-"timestamp": 1797560909,
+"timestamp": 1797561369,
 "availability": {
 "order": true,
 "market_order": true,
