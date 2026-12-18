@@ -1,0 +1,298 @@
+取得元：https://coincheck.com/ja/exchange/fee
+取得日時：2026-12-18 02:17:29 UTC
+HTTP 200
+
+取引所手数料 | 暗号資産取引所のCoincheck（コインチェック）
+ログイン
+会員登録
+お知らせ
+お知らせ
+{{article.title}}
+{{$filters.date(article.date, 'YYYY/MM/dd HH:mm')}}
+すべてのお知らせ一覧へ
+お知らせ
+読み込み中
+{{ languageName(language) }}
+{{ languageName(langItem) }}
+決済アカウント
+取引アカウント
+振替
+本人確認
+ログアウト
+{{$filters.fraction(current_account.balance.btc, 8)}}
+BTC
+{{$filters.fraction(current_account.balance.jpy, 8)}}
+JPY
+お知らせ
+お知らせ
+{{article.title}}
+{{$filters.date(article.date, 'YYYY/MM/dd HH:mm')}}
+すべてのお知らせ一覧へ
+お知らせ
+読み込み中
+{{ languageName(language) }}
+{{ languageName(langItem) }}
+貸暗号資産
+取引アカウント
+振替
+本人確認
+ログアウト
+ログイン
+会員登録
+4 || isPhone && !ios && !android }">
+総資産
+ヘッダーに表示
+総資産
+¥ {{ $filters.cut_decimal_zero($filters.number(balance.net_assets.jpy, 1)) }}
+残高
+利用中
+{{ cur.toUpperCase() }}
+¥ {{ $filters.cut_decimal_zero($filters.number(balance.coincheck.available[cur])) }}
+¥ {{ $filters.cut_decimal_zero($filters.number(balance.coincheck.in_use[cur])) }}
+hideMobileMenu()">
+決済アカウント
+アカウントID {{current_account.id}}
+取引アカウント
+振替
+ホーム
+商品を販売
+販売履歴
+日本円を出金
+ショップ情報
+その場で決済
+設定
+お問い合わせ
+貸暗号資産
+アカウントID {{current_account.id}}
+取引アカウント
+振替
+ホーム
+貸暗号資産
+コインを送る
+コインを受け取る
+設定
+Coincheckへようこそ
+暗号資産サービスをご利用するには、
+アカウント が必要です。
+ホーム
+ウォレット
+総資産
+日本円の入金
+日本円の出金
+販売所
+暗号資産の送金
+暗号資産等の受取
+Coincheckチャット
+Coincheckつみたて
+貸暗号資産
+大口OTC取引
+Coincheck NFT
+IEO
+取引所
+ホーム
+ウォレット
+総資産
+日本円の入金
+日本円の出金
+販売所
+暗号資産の送金
+暗号資産等の受取
+Coincheckチャット
+Coincheckつみたて
+貸暗号資産
+大口OTC取引
+Coincheck NFT
+IEO
+取引所
+アカウント変更
+本人確認
+電話番号認証
+税務上の届出
+取引履歴
+レバレッジ取引履歴
+ログイン履歴
+振替
+Coincheckでんき
+Coincheckガス
+連携サービス
+基本設定の変更
+2段階認証
+パスキー認証
+重要事項の承諾
+APIキー
+ステーキング
+取扱い暗号資産の終値一覧
+ヘルプ／お問い合わせ
+ログアウト
+取引所手数料
+取引所 およびAPIでの取引所利用に関する手数料の説明です。
+入金や出金についての手数料は こちら のページをご覧ください。
+Maker 手数料は指値注文が注文板上に並び、その後約定した際に適用されます。反対に Taker 手数料は注文が板上に並ばず約定した際に適用されます。
+板寄せ（Itayose）の手数料は、取引所が停止し再開する際に実施される板寄せで約定した際に一律で適用されます。
+日本円(JPY)の金額指定での購入の際には、指定した金額内で手数料が差し引かれます。
+暗号資産の売却の際には、約定金額から手数料が差し引かれます。
+Maker 手数料 |
+Taker 手数料 |
+Itayose 手数料 |
+BTC: 0.000 %
+ETH: 0.000 %
+ETC: 0.050 %
+LSK: 0.000 %
+XRP: 0.000 %
+XEM: 0.000 %
+BCH: 0.000 %
+MONA: 0.000 %
+IOST: 0.050 %
+CHZ: 0.000 %
+IMX: 0.000 %
+SHIB: 0.000 %
+AVAX: 0.000 %
+FNCT: 0.050 %
+WBTC: 0.000 %
+BRIL: 0.050 %
+DOGE: 0.000 %
+PEPE: 0.000 %
+MASK: 0.000 %
+MANA: 0.000 %
+TRX: 0.000 %
+GRT: 0.000 %
+SOL: 0.000 %
+FPL: 0.050 %
+SUI: 0.000 %
+|
+BTC: 0.000 %
+ETH: 0.000 %
+ETC: 0.100 %
+LSK: 0.000 %
+XRP: 0.000 %
+XEM: 0.000 %
+BCH: 0.000 %
+MONA: 0.000 %
+IOST: 0.100 %
+CHZ: 0.000 %
+IMX: 0.000 %
+SHIB: 0.000 %
+AVAX: 0.000 %
+FNCT: 0.100 %
+WBTC: 0.000 %
+BRIL: 0.100 %
+DOGE: 0.000 %
+PEPE: 0.000 %
+MASK: 0.000 %
+MANA: 0.000 %
+TRX: 0.000 %
+GRT: 0.000 %
+SOL: 0.000 %
+FPL: 0.100 %
+SUI: 0.000 %
+|
+BTC: 0.000 %
+ETH: 0.000 %
+ETC: 0.050 %
+LSK: 0.000 %
+XRP: 0.000 %
+XEM: 0.000 %
+BCH: 0.000 %
+MONA: 0.000 %
+IOST: 0.050 %
+CHZ: 0.000 %
+IMX: 0.000 %
+SHIB: 0.000 %
+AVAX: 0.000 %
+FNCT: 0.050 %
+WBTC: 0.000 %
+BRIL: 0.050 %
+DOGE: 0.000 %
+PEPE: 0.000 %
+MASK: 0.000 %
+MANA: 0.000 %
+TRX: 0.000 %
+GRT: 0.000 %
+SOL: 0.000 %
+FPL: 0.050 %
+SUI: 0.000 %
+|
+Coincheck
+取引所手数料
+Language
+English
+日本語
+コインチェック株式会社
+暗号資産交換業者
+登録番号：関東財務局長00014号
+第一種金融商品取引業
+関東財務局長（金商）第 3540 号
+電子決済手段等取引業
+関東財務局長 第00002号
+一般社団法人
+日本暗号資産等取引業協会会員
+PRODUCTS
+販売所
+取引所
+Coincheck アプリ
+Coincheck つみたて
+Coincheck IEO
+Coincheck NFT
+Coincheck でんき
+Coincheck ガス
+Coincheck アンケート
+Coincheck 貸暗号資産サービス
+Coincheck ステーキング
+Coincheck 大口OTC取引サービス
+Coincheck Prime
+Coincheck Partners
+SERVICE GUIDES
+ビットコイン購入方法
+取引所 API
+SUPPORT
+ヘルプセンター/お問い合わせ
+取扱い暗号資産の終値一覧
+手数料
+NFTマーケットプレイスに関する手数料
+注文数量について
+苦情処理・紛争解決に係る業務運営体制
+取引における注意事項
+不公正取引について
+INFO
+暗号資産とは？
+ビットコインとは？
+アルトコインとは？
+Coincheck コラム
+暗号資産（仮想通貨）チャート一覧
+取引説明書
+Coincheckつみたて取引説明書
+Coincheck NFT取引説明書
+Coincheck貸暗号資産取引説明書
+Coincheck OnRamp取引説明書
+Coincheckレバレッジ（暗号資産関連店頭デリバティブ取引）取引説明書（兼契約締結前交付書面）
+取扱暗号資産の概要説明書
+当社における新規取り扱い暗号資産の審査について
+取扱電子決済手段の概要説明書
+X | @coincheckjp
+Facebook | 公式ページ
+ABOUT
+会社概要
+実施中のキャンペーン
+採用情報
+利用規約
+Coincheckつみたて利用規約
+Coincheck NFT利用規約
+「暗号資産」消費貸借契約約款
+貸暗号資産利用規約
+Coincheckレバレッジ（暗号資産関連店頭デリバティブ取引）利用規約
+メルコイン連携サービスに関する特約事項
+特商法について
+プライバシーポリシー
+プライバシーポリシー（Coincheckレバレッジ用特約）
+外部送信情報
+システムリスク管理基本方針
+情報セキュリティポリシー
+反社会的勢力対応基本方針
+マネー・ローンダリング等防止基本方針
+計画されたHF及び新コインへの当社対応指針
+債務の履行に関する方針
+最良執行方針
+利益相反管理方針
+勧誘方針
+不正取引に係る補償方針
+サイトポリシー

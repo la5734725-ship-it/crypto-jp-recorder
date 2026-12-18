@@ -1,0 +1,4 @@
+取得元：https://bitbank.cc/docs/fees/
+取得日時：2026-12-18 02:17:30 UTC
+HTTP 200
+

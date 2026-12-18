@@ -1,0 +1,4 @@
+取得元：https://coin.z.com/jp/corporate/info/fee/
+取得日時：2026-12-18 02:16:58 UTC
+HTTP 200
+
