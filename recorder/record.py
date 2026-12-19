@@ -123,10 +123,29 @@ async def forever(ex, fn):
         delay = min(delay * 2, 60)
 
 
-def bitbank_pairs():
+SAVED = pathlib.Path(__file__).resolve().parents[1] / "docs" / "raw"   # 接続確認で保存した一覧（取れないときの代わり）
+
+
+def _listing(url, saved, pick, name):
+    """銘柄の一覧を取る。取引所の保守中などで取れなければ、保存した一覧を使う（起動で落ちないように。2026-12-19 の直し）。"""
     import requests
-    js = requests.get("https://api.bitbank.cc/v1/spot/pairs", headers=UA, timeout=30).json()
-    return [p["name"] for p in js["data"]["pairs"] if p["quote_asset"] == "jpy" and p["is_enabled"] and not p["stop_order"]]
+    for k in range(3):
+        try:
+            out = pick(requests.get(url, headers=UA, timeout=30).json())
+            if out:
+                return out
+        except Exception as e:     # noqa: BLE001
+            log(name, "一覧が取れない", type(e).__name__, str(e)[:120])
+        time.sleep(5 * (k + 1))
+    out = pick(json.loads((SAVED / saved).read_text()))
+    log(name, f"一覧が取れないので、保存した一覧（{len(out)}）を使う")
+    return out
+
+
+def bitbank_pairs():
+    return _listing("https://api.bitbank.cc/v1/spot/pairs", "bitbank_pairs.json",
+                    lambda js: [p["name"] for p in js["data"]["pairs"]
+                                if p["quote_asset"] == "jpy" and p["is_enabled"] and not p["stop_order"]], "bitbank")
 
 
 async def bitbank(pairs):
@@ -190,9 +209,8 @@ GMO = ["BTC", "ETH", "BCH", "LTC", "XRP", "XLM", "DOT", "ATOM", "FCR", "ADA", "L
 
 
 def gmo_symbols():
-    import requests
-    js = requests.get("https://api.coin.z.com/public/v1/symbols", headers=UA, timeout=30).json()
-    return [x["symbol"] for x in js["data"] if "_" not in x["symbol"]]     # 現物だけ（_JPY はレバレッジ）
+    return _listing("https://api.coin.z.com/public/v1/symbols", "gmo_symbols.json",
+                    lambda js: [x["symbol"] for x in js["data"] if "_" not in x["symbol"]], "gmo")   # 現物だけ（_JPY はレバレッジ）
 
 
 async def gmo(symbols):
